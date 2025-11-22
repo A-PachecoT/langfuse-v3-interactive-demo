@@ -45,8 +45,8 @@ A comprehensive demonstration of [Langfuse](https://langfuse.com) Python SDK v3 
 1. **Clone and setup:**
 ```bash
 # Clone the repository
-git clone https://github.com/A-PachecoT/langfuse-demo-python-sdk.git
-cd langfuse-demo-python-sdk
+git clone https://github.com/A-PachecoT/langfuse-v3-interactive-demo.git
+cd langfuse-v3-interactive-demo
 
 # Create virtual environment with uv (recommended)
 uv venv
